@@ -1,0 +1,7 @@
+build/
+bin/
+data/
+*.o
+*.exe
+__pycache__/
+.ipynb_checkpoints/
