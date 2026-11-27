@@ -1,0 +1,1001 @@
+file,class,duration_s,details
+00000_tone.wav,tone,0.947,freqs=1922
+00001_chirp.wav,chirp,1.532,linear 4656->948
+00002_vowel.wav,vowel,1.686,/o/ f0=186
+00003_word.wav,word,1.254,e-a-e-e
+00004_noise.wav,noise,2.000,brown
+00005_pluck.wav,pluck,2.787,f0=650
+00006_tone.wav,tone,2.395,freqs=1108/339
+00007_chirp.wav,chirp,0.618,linear 6758->4840
+00008_vowel.wav,vowel,2.798,/u/ f0=257
+00009_word.wav,word,0.622,a-fric
+00010_noise.wav,noise,1.306,pink
+00011_pluck.wav,pluck,2.550,f0=505
+00012_tone.wav,tone,1.107,freqs=2266
+00013_chirp.wav,chirp,0.938,exp 1668->1360
+00014_vowel.wav,vowel,1.126,/i/ f0=256
+00015_word.wav,word,1.690,o-o-e
+00016_noise.wav,noise,1.195,white
+00017_pluck.wav,pluck,1.298,f0=750
+00018_tone.wav,tone,1.400,freqs=2484
+00019_chirp.wav,chirp,2.285,exp 5353->6848
+00020_vowel.wav,vowel,1.163,/e/ f0=216
+00021_word.wav,word,1.645,e-fric
+00022_noise.wav,noise,2.693,brown
+00023_pluck.wav,pluck,2.192,f0=366
+00024_tone.wav,tone,2.984,freqs=2739/348/384
+00025_chirp.wav,chirp,1.256,exp 1117->3869
+00026_vowel.wav,vowel,2.874,/i/ f0=253
+00027_word.wav,word,2.676,a-fric-i-u
+00028_noise.wav,noise,2.456,brown
+00029_pluck.wav,pluck,2.339,f0=640
+00030_tone.wav,tone,0.626,freqs=3157/1617
+00031_chirp.wav,chirp,0.522,linear 3704->1277
+00032_vowel.wav,vowel,0.789,/o/ f0=198
+00033_word.wav,word,1.226,a-fric
+00034_noise.wav,noise,2.583,brown
+00035_pluck.wav,pluck,2.519,f0=101
+00036_tone.wav,tone,0.610,freqs=2441/2795
+00037_chirp.wav,chirp,0.985,linear 2640->2231
+00038_vowel.wav,vowel,1.175,/i/ f0=115
+00039_word.wav,word,2.143,i-fric-a
+00040_noise.wav,noise,1.427,white
+00041_pluck.wav,pluck,0.954,f0=710
+00042_tone.wav,tone,2.385,freqs=441
+00043_chirp.wav,chirp,2.008,linear 5996->6972
+00044_vowel.wav,vowel,1.668,/a/ f0=191
+00045_word.wav,word,2.271,a-a-a
+00046_noise.wav,noise,2.484,pink
+00047_pluck.wav,pluck,0.782,f0=509
+00048_tone.wav,tone,1.095,freqs=3792
+00049_chirp.wav,chirp,2.143,linear 3805->5925
+00050_vowel.wav,vowel,2.103,/u/ f0=187
+00051_word.wav,word,2.007,u-fric
+00052_noise.wav,noise,2.166,pink
+00053_pluck.wav,pluck,2.886,f0=503
+00054_tone.wav,tone,1.177,freqs=3161/2116
+00055_chirp.wav,chirp,1.859,exp 4402->5415
+00056_vowel.wav,vowel,2.853,/e/ f0=206
+00057_word.wav,word,0.783,u-fric-o-e
+00058_noise.wav,noise,2.892,white
+00059_pluck.wav,pluck,2.784,f0=97
+00060_tone.wav,tone,0.574,freqs=1901/1599
+00061_chirp.wav,chirp,0.723,linear 3689->4407
+00062_vowel.wav,vowel,0.864,/i/ f0=252
+00063_word.wav,word,2.164,e-i-u-fric
+00064_noise.wav,noise,0.786,white
+00065_pluck.wav,pluck,2.852,f0=374
+00066_tone.wav,tone,1.793,freqs=1085/1796/3012
+00067_chirp.wav,chirp,2.145,exp 3522->1532
+00068_vowel.wav,vowel,1.115,/o/ f0=180
+00069_word.wav,word,2.844,a-i-a-i
+00070_noise.wav,noise,1.623,pink
+00071_pluck.wav,pluck,1.719,f0=533
+00072_tone.wav,tone,2.796,freqs=867
+00073_chirp.wav,chirp,2.389,linear 6484->1488
+00074_vowel.wav,vowel,0.983,/e/ f0=252
+00075_word.wav,word,1.469,u-fric-i
+00076_noise.wav,noise,2.500,pink
+00077_pluck.wav,pluck,0.686,f0=629
+00078_tone.wav,tone,1.198,freqs=3542
+00079_chirp.wav,chirp,2.224,linear 2410->4224
+00080_vowel.wav,vowel,1.971,/i/ f0=248
+00081_word.wav,word,2.946,o-o-o-fric
+00082_noise.wav,noise,2.849,pink
+00083_pluck.wav,pluck,2.513,f0=380
+00084_tone.wav,tone,0.793,freqs=3751/1997
+00085_chirp.wav,chirp,2.246,exp 3623->2825
+00086_vowel.wav,vowel,2.156,/u/ f0=122
+00087_word.wav,word,2.193,i-u-e
+00088_noise.wav,noise,1.732,brown
+00089_pluck.wav,pluck,1.692,f0=316
+00090_tone.wav,tone,1.702,freqs=2205/3877/1511
+00091_chirp.wav,chirp,1.716,linear 6830->1199
+00092_vowel.wav,vowel,2.622,/u/ f0=157
+00093_word.wav,word,1.351,e-fric
+00094_noise.wav,noise,1.544,white
+00095_pluck.wav,pluck,1.172,f0=396
+00096_tone.wav,tone,0.525,freqs=1439
+00097_chirp.wav,chirp,1.087,exp 1038->3661
+00098_vowel.wav,vowel,1.653,/u/ f0=190
+00099_word.wav,word,1.854,u-o-a
+00100_noise.wav,noise,0.875,brown
+00101_pluck.wav,pluck,2.031,f0=616
+00102_tone.wav,tone,2.856,freqs=498/1024
+00103_chirp.wav,chirp,1.253,exp 5890->1543
+00104_vowel.wav,vowel,1.724,/a/ f0=235
+00105_word.wav,word,1.067,e-fric-i
+00106_noise.wav,noise,1.425,pink
+00107_pluck.wav,pluck,1.577,f0=81
+00108_tone.wav,tone,2.744,freqs=2361/3723
+00109_chirp.wav,chirp,2.518,linear 3164->5552
+00110_vowel.wav,vowel,1.919,/u/ f0=100
+00111_word.wav,word,1.630,o-fric-u-fric
+00112_noise.wav,noise,2.188,brown
+00113_pluck.wav,pluck,2.577,f0=544
+00114_tone.wav,tone,0.773,freqs=591/2227/1147
+00115_chirp.wav,chirp,1.617,exp 3995->3521
+00116_vowel.wav,vowel,1.687,/u/ f0=168
+00117_word.wav,word,1.605,i-fric-e
+00118_noise.wav,noise,2.613,white
+00119_pluck.wav,pluck,2.031,f0=88
+00120_tone.wav,tone,0.515,freqs=2725/180/870
+00121_chirp.wav,chirp,1.782,exp 3815->5462
+00122_vowel.wav,vowel,1.896,/i/ f0=176
+00123_word.wav,word,0.535,e-fric-i-fric
+00124_noise.wav,noise,2.473,white
+00125_pluck.wav,pluck,1.577,f0=683
+00126_tone.wav,tone,2.580,freqs=3285/1842/2850
+00127_chirp.wav,chirp,2.142,linear 6219->1790
+00128_vowel.wav,vowel,2.410,/a/ f0=104
+00129_word.wav,word,2.454,a-o-e-fric
+00130_noise.wav,noise,0.675,pink
+00131_pluck.wav,pluck,1.948,f0=576
+00132_tone.wav,tone,2.344,freqs=2384/114
+00133_chirp.wav,chirp,0.832,exp 2592->782
+00134_vowel.wav,vowel,2.004,/i/ f0=137
+00135_word.wav,word,2.962,i-e-e-fric
+00136_noise.wav,noise,2.013,white
+00137_pluck.wav,pluck,2.337,f0=624
+00138_tone.wav,tone,0.510,freqs=3731/934/3931
+00139_chirp.wav,chirp,0.901,exp 3512->4154
+00140_vowel.wav,vowel,1.803,/u/ f0=223
+00141_word.wav,word,2.339,a-a
+00142_noise.wav,noise,2.251,brown
+00143_pluck.wav,pluck,1.954,f0=169
+00144_tone.wav,tone,1.821,freqs=2922
+00145_chirp.wav,chirp,1.932,exp 1955->4973
+00146_vowel.wav,vowel,2.413,/i/ f0=153
+00147_word.wav,word,0.951,i-a-u
+00148_noise.wav,noise,2.892,pink
+00149_pluck.wav,pluck,2.882,f0=184
+00150_tone.wav,tone,2.439,freqs=1260/401/1477
+00151_chirp.wav,chirp,1.341,linear 426->602
+00152_vowel.wav,vowel,2.143,/u/ f0=157
+00153_word.wav,word,1.487,o-e-u-a
+00154_noise.wav,noise,2.115,white
+00155_pluck.wav,pluck,1.798,f0=459
+00156_tone.wav,tone,1.145,freqs=3482/2701/2162
+00157_chirp.wav,chirp,1.602,linear 1294->2300
+00158_vowel.wav,vowel,2.845,/e/ f0=105
+00159_word.wav,word,2.238,a-fric-e
+00160_noise.wav,noise,1.916,white
+00161_pluck.wav,pluck,2.756,f0=195
+00162_tone.wav,tone,1.152,freqs=3009/3170
+00163_chirp.wav,chirp,0.502,exp 500->1722
+00164_vowel.wav,vowel,1.784,/e/ f0=127
+00165_word.wav,word,0.965,o-fric-e
+00166_noise.wav,noise,1.031,brown
+00167_pluck.wav,pluck,0.722,f0=500
+00168_tone.wav,tone,0.884,freqs=3517
+00169_chirp.wav,chirp,2.896,exp 1813->1510
+00170_vowel.wav,vowel,2.269,/i/ f0=110
+00171_word.wav,word,2.989,e-fric-u
+00172_noise.wav,noise,1.386,white
+00173_pluck.wav,pluck,2.430,f0=891
+00174_tone.wav,tone,1.208,freqs=3665/1930/3757
+00175_chirp.wav,chirp,1.667,exp 3788->1421
+00176_vowel.wav,vowel,1.753,/i/ f0=160
+00177_word.wav,word,0.653,o-fric-a
+00178_noise.wav,noise,2.897,brown
+00179_pluck.wav,pluck,0.713,f0=151
+00180_tone.wav,tone,2.489,freqs=958/2821
+00181_chirp.wav,chirp,2.506,exp 5530->760
+00182_vowel.wav,vowel,1.031,/e/ f0=123
+00183_word.wav,word,1.470,o-e-i
+00184_noise.wav,noise,1.694,brown
+00185_pluck.wav,pluck,2.295,f0=427
+00186_tone.wav,tone,1.870,freqs=2030/501/1023
+00187_chirp.wav,chirp,2.418,exp 5392->4682
+00188_vowel.wav,vowel,2.239,/u/ f0=167
+00189_word.wav,word,2.374,o-fric-i-fric
+00190_noise.wav,noise,2.246,brown
+00191_pluck.wav,pluck,1.655,f0=465
+00192_tone.wav,tone,2.039,freqs=3089
+00193_chirp.wav,chirp,1.861,linear 4186->1719
+00194_vowel.wav,vowel,1.513,/a/ f0=192
+00195_word.wav,word,2.395,o-fric-i
+00196_noise.wav,noise,0.595,pink
+00197_pluck.wav,pluck,0.904,f0=151
+00198_tone.wav,tone,2.654,freqs=3161/410
+00199_chirp.wav,chirp,2.256,linear 2258->1446
+00200_vowel.wav,vowel,2.437,/a/ f0=223
+00201_word.wav,word,1.919,e-i-u-fric
+00202_noise.wav,noise,1.102,white
+00203_pluck.wav,pluck,2.266,f0=547
+00204_tone.wav,tone,2.944,freqs=3316/1710
+00205_chirp.wav,chirp,1.149,linear 3653->1891
+00206_vowel.wav,vowel,1.053,/o/ f0=163
+00207_word.wav,word,0.743,a-fric-o-u
+00208_noise.wav,noise,2.021,pink
+00209_pluck.wav,pluck,2.495,f0=495
+00210_tone.wav,tone,1.722,freqs=185
+00211_chirp.wav,chirp,0.844,exp 3704->2470
+00212_vowel.wav,vowel,1.709,/i/ f0=235
+00213_word.wav,word,1.254,o-a-e
+00214_noise.wav,noise,2.640,brown
+00215_pluck.wav,pluck,2.869,f0=128
+00216_tone.wav,tone,2.886,freqs=2237
+00217_chirp.wav,chirp,2.284,exp 5628->5988
+00218_vowel.wav,vowel,0.741,/o/ f0=144
+00219_word.wav,word,2.919,u-a
+00220_noise.wav,noise,1.236,white
+00221_pluck.wav,pluck,0.733,f0=342
+00222_tone.wav,tone,1.203,freqs=2990
+00223_chirp.wav,chirp,1.760,linear 3565->5419
+00224_vowel.wav,vowel,1.890,/e/ f0=205
+00225_word.wav,word,1.868,e-fric-a-o
+00226_noise.wav,noise,0.943,brown
+00227_pluck.wav,pluck,2.180,f0=740
+00228_tone.wav,tone,1.088,freqs=3267/3377/1031
+00229_chirp.wav,chirp,0.747,exp 2119->5785
+00230_vowel.wav,vowel,1.269,/a/ f0=150
+00231_word.wav,word,2.416,e-fric
+00232_noise.wav,noise,2.138,pink
+00233_pluck.wav,pluck,2.033,f0=438
+00234_tone.wav,tone,2.354,freqs=3003
+00235_chirp.wav,chirp,2.100,exp 159->3383
+00236_vowel.wav,vowel,2.214,/i/ f0=190
+00237_word.wav,word,2.923,i-a
+00238_noise.wav,noise,1.678,pink
+00239_pluck.wav,pluck,0.872,f0=247
+00240_tone.wav,tone,2.733,freqs=3741
+00241_chirp.wav,chirp,2.466,linear 4652->5996
+00242_vowel.wav,vowel,1.107,/o/ f0=251
+00243_word.wav,word,2.567,i-fric-e-a
+00244_noise.wav,noise,2.932,pink
+00245_pluck.wav,pluck,2.325,f0=305
+00246_tone.wav,tone,1.380,freqs=418/1565/3160
+00247_chirp.wav,chirp,2.571,exp 6373->598
+00248_vowel.wav,vowel,1.561,/i/ f0=227
+00249_word.wav,word,1.776,o-e-e
+00250_noise.wav,noise,2.809,white
+00251_pluck.wav,pluck,2.583,f0=863
+00252_tone.wav,tone,2.408,freqs=3446/2990
+00253_chirp.wav,chirp,1.259,linear 3982->2673
+00254_vowel.wav,vowel,1.170,/i/ f0=154
+00255_word.wav,word,1.780,a-e-o
+00256_noise.wav,noise,2.882,brown
+00257_pluck.wav,pluck,2.650,f0=493
+00258_tone.wav,tone,2.533,freqs=2910
+00259_chirp.wav,chirp,1.490,exp 1383->6479
+00260_vowel.wav,vowel,1.978,/i/ f0=157
+00261_word.wav,word,2.661,i-u-o
+00262_noise.wav,noise,1.985,pink
+00263_pluck.wav,pluck,1.790,f0=433
+00264_tone.wav,tone,1.729,freqs=702/648/2178
+00265_chirp.wav,chirp,0.897,exp 6414->5699
+00266_vowel.wav,vowel,2.221,/e/ f0=248
+00267_word.wav,word,0.569,i-e
+00268_noise.wav,noise,1.623,white
+00269_pluck.wav,pluck,0.598,f0=802
+00270_tone.wav,tone,1.438,freqs=990/422
+00271_chirp.wav,chirp,2.528,exp 2586->1153
+00272_vowel.wav,vowel,1.881,/o/ f0=187
+00273_word.wav,word,1.737,o-fric-e
+00274_noise.wav,noise,2.328,brown
+00275_pluck.wav,pluck,0.791,f0=439
+00276_tone.wav,tone,1.416,freqs=610/595/266
+00277_chirp.wav,chirp,0.681,linear 3404->1514
+00278_vowel.wav,vowel,1.347,/o/ f0=112
+00279_word.wav,word,0.955,i-fric-a
+00280_noise.wav,noise,2.168,pink
+00281_pluck.wav,pluck,2.697,f0=721
+00282_tone.wav,tone,1.925,freqs=1020
+00283_chirp.wav,chirp,2.604,linear 5526->3762
+00284_vowel.wav,vowel,2.583,/u/ f0=150
+00285_word.wav,word,1.661,u-fric
+00286_noise.wav,noise,1.095,pink
+00287_pluck.wav,pluck,0.581,f0=293
+00288_tone.wav,tone,0.716,freqs=1174/1435
+00289_chirp.wav,chirp,1.542,linear 1309->1097
+00290_vowel.wav,vowel,2.804,/u/ f0=167
+00291_word.wav,word,0.577,u-fric-a-o
+00292_noise.wav,noise,1.193,pink
+00293_pluck.wav,pluck,2.214,f0=356
+00294_tone.wav,tone,2.468,freqs=1688/1444/420
+00295_chirp.wav,chirp,1.972,exp 1201->5441
+00296_vowel.wav,vowel,2.232,/i/ f0=162
+00297_word.wav,word,2.570,o-fric-a-fric
+00298_noise.wav,noise,2.129,brown
+00299_pluck.wav,pluck,1.101,f0=279
+00300_tone.wav,tone,2.567,freqs=1464
+00301_chirp.wav,chirp,2.361,linear 3646->5594
+00302_vowel.wav,vowel,2.717,/u/ f0=116
+00303_word.wav,word,2.286,a-fric-u
+00304_noise.wav,noise,0.659,white
+00305_pluck.wav,pluck,2.749,f0=284
+00306_tone.wav,tone,1.909,freqs=1558/3337/3364
+00307_chirp.wav,chirp,1.883,exp 3279->1799
+00308_vowel.wav,vowel,2.267,/u/ f0=119
+00309_word.wav,word,2.642,i-i-o
+00310_noise.wav,noise,2.714,brown
+00311_pluck.wav,pluck,1.165,f0=892
+00312_tone.wav,tone,2.545,freqs=3445/2649
+00313_chirp.wav,chirp,2.582,linear 3869->3572
+00314_vowel.wav,vowel,0.579,/i/ f0=175
+00315_word.wav,word,0.579,o-fric
+00316_noise.wav,noise,1.464,pink
+00317_pluck.wav,pluck,2.567,f0=855
+00318_tone.wav,tone,2.802,freqs=2178
+00319_chirp.wav,chirp,2.023,linear 4004->4850
+00320_vowel.wav,vowel,0.814,/a/ f0=257
+00321_word.wav,word,0.780,u-fric
+00322_noise.wav,noise,2.002,brown
+00323_pluck.wav,pluck,1.512,f0=548
+00324_tone.wav,tone,2.750,freqs=1934/2899/418
+00325_chirp.wav,chirp,1.153,exp 1467->922
+00326_vowel.wav,vowel,0.913,/a/ f0=172
+00327_word.wav,word,1.627,i-u
+00328_noise.wav,noise,2.787,brown
+00329_pluck.wav,pluck,0.969,f0=763
+00330_tone.wav,tone,1.528,freqs=3565/1530
+00331_chirp.wav,chirp,1.338,linear 5376->295
+00332_vowel.wav,vowel,1.956,/o/ f0=131
+00333_word.wav,word,2.546,o-u
+00334_noise.wav,noise,2.493,brown
+00335_pluck.wav,pluck,2.608,f0=880
+00336_tone.wav,tone,2.764,freqs=3509
+00337_chirp.wav,chirp,0.773,linear 1004->6946
+00338_vowel.wav,vowel,1.054,/e/ f0=165
+00339_word.wav,word,1.064,o-fric-e
+00340_noise.wav,noise,2.400,white
+00341_pluck.wav,pluck,1.320,f0=92
+00342_tone.wav,tone,0.828,freqs=726/3015
+00343_chirp.wav,chirp,2.041,linear 3962->2538
+00344_vowel.wav,vowel,1.599,/i/ f0=216
+00345_word.wav,word,0.724,e-fric-i-o
+00346_noise.wav,noise,0.877,brown
+00347_pluck.wav,pluck,2.827,f0=304
+00348_tone.wav,tone,2.144,freqs=3795
+00349_chirp.wav,chirp,1.333,linear 463->5007
+00350_vowel.wav,vowel,2.543,/u/ f0=233
+00351_word.wav,word,1.893,i-o-a-fric
+00352_noise.wav,noise,1.142,white
+00353_pluck.wav,pluck,2.235,f0=253
+00354_tone.wav,tone,0.578,freqs=1333/1347/480
+00355_chirp.wav,chirp,2.986,linear 4161->6566
+00356_vowel.wav,vowel,0.871,/o/ f0=106
+00357_word.wav,word,2.232,i-fric
+00358_noise.wav,noise,1.876,brown
+00359_pluck.wav,pluck,2.193,f0=831
+00360_tone.wav,tone,1.272,freqs=1784
+00361_chirp.wav,chirp,1.577,exp 3757->1480
+00362_vowel.wav,vowel,2.786,/e/ f0=202
+00363_word.wav,word,2.657,a-u
+00364_noise.wav,noise,1.178,white
+00365_pluck.wav,pluck,2.932,f0=601
+00366_tone.wav,tone,1.412,freqs=2827/939/2360
+00367_chirp.wav,chirp,0.653,linear 5459->1021
+00368_vowel.wav,vowel,1.524,/o/ f0=227
+00369_word.wav,word,2.650,o-a-i
+00370_noise.wav,noise,2.395,brown
+00371_pluck.wav,pluck,1.317,f0=793
+00372_tone.wav,tone,1.524,freqs=475/3045
+00373_chirp.wav,chirp,1.976,linear 4364->5553
+00374_vowel.wav,vowel,2.572,/i/ f0=153
+00375_word.wav,word,1.151,u-fric-o-a
+00376_noise.wav,noise,2.181,brown
+00377_pluck.wav,pluck,1.433,f0=262
+00378_tone.wav,tone,2.074,freqs=3122
+00379_chirp.wav,chirp,0.863,exp 4954->4770
+00380_vowel.wav,vowel,1.214,/i/ f0=93
+00381_word.wav,word,1.530,u-u-e-fric
+00382_noise.wav,noise,0.506,white
+00383_pluck.wav,pluck,2.467,f0=215
+00384_tone.wav,tone,1.692,freqs=1055/2346
+00385_chirp.wav,chirp,2.168,exp 5577->4947
+00386_vowel.wav,vowel,0.800,/u/ f0=103
+00387_word.wav,word,2.070,a-a-u-fric
+00388_noise.wav,noise,1.001,brown
+00389_pluck.wav,pluck,1.103,f0=856
+00390_tone.wav,tone,0.614,freqs=3404
+00391_chirp.wav,chirp,0.528,linear 4866->2488
+00392_vowel.wav,vowel,1.455,/i/ f0=252
+00393_word.wav,word,2.765,u-fric-e
+00394_noise.wav,noise,0.639,brown
+00395_pluck.wav,pluck,2.965,f0=189
+00396_tone.wav,tone,1.318,freqs=3865/1896
+00397_chirp.wav,chirp,2.736,exp 3247->3987
+00398_vowel.wav,vowel,0.657,/i/ f0=111
+00399_word.wav,word,2.159,i-i
+00400_noise.wav,noise,1.228,white
+00401_pluck.wav,pluck,1.309,f0=406
+00402_tone.wav,tone,2.834,freqs=1839
+00403_chirp.wav,chirp,2.366,linear 4596->3311
+00404_vowel.wav,vowel,2.413,/i/ f0=145
+00405_word.wav,word,1.348,o-fric-a
+00406_noise.wav,noise,1.157,brown
+00407_pluck.wav,pluck,2.368,f0=613
+00408_tone.wav,tone,2.471,freqs=1985/401
+00409_chirp.wav,chirp,1.703,linear 4768->3343
+00410_vowel.wav,vowel,2.194,/e/ f0=104
+00411_word.wav,word,1.382,i-fric-u-fric
+00412_noise.wav,noise,0.941,brown
+00413_pluck.wav,pluck,1.318,f0=242
+00414_tone.wav,tone,0.802,freqs=124/2511
+00415_chirp.wav,chirp,2.378,exp 6184->3304
+00416_vowel.wav,vowel,1.558,/e/ f0=193
+00417_word.wav,word,1.079,o-fric-i
+00418_noise.wav,noise,1.194,pink
+00419_pluck.wav,pluck,1.182,f0=249
+00420_tone.wav,tone,2.543,freqs=1800
+00421_chirp.wav,chirp,2.506,exp 408->3280
+00422_vowel.wav,vowel,1.095,/a/ f0=223
+00423_word.wav,word,1.921,i-fric-o
+00424_noise.wav,noise,0.958,white
+00425_pluck.wav,pluck,1.168,f0=298
+00426_tone.wav,tone,0.724,freqs=3278
+00427_chirp.wav,chirp,0.856,exp 3584->1327
+00428_vowel.wav,vowel,1.534,/o/ f0=94
+00429_word.wav,word,2.269,a-e-e
+00430_noise.wav,noise,0.925,brown
+00431_pluck.wav,pluck,2.759,f0=497
+00432_tone.wav,tone,0.839,freqs=3756/2359/579
+00433_chirp.wav,chirp,2.853,linear 1780->692
+00434_vowel.wav,vowel,2.027,/a/ f0=159
+00435_word.wav,word,2.342,e-fric-i-fric
+00436_noise.wav,noise,2.247,white
+00437_pluck.wav,pluck,2.365,f0=328
+00438_tone.wav,tone,2.560,freqs=3891/2940
+00439_chirp.wav,chirp,2.663,linear 5711->3884
+00440_vowel.wav,vowel,1.393,/e/ f0=162
+00441_word.wav,word,2.057,i-e
+00442_noise.wav,noise,1.366,white
+00443_pluck.wav,pluck,1.949,f0=678
+00444_tone.wav,tone,1.539,freqs=3495
+00445_chirp.wav,chirp,2.402,exp 5309->5437
+00446_vowel.wav,vowel,0.667,/o/ f0=188
+00447_word.wav,word,1.036,i-fric-o
+00448_noise.wav,noise,2.903,white
+00449_pluck.wav,pluck,2.451,f0=441
+00450_tone.wav,tone,1.892,freqs=549/3360
+00451_chirp.wav,chirp,2.081,exp 4662->442
+00452_vowel.wav,vowel,0.932,/u/ f0=144
+00453_word.wav,word,1.503,o-fric-i-o
+00454_noise.wav,noise,1.858,white
+00455_pluck.wav,pluck,1.576,f0=447
+00456_tone.wav,tone,1.327,freqs=1376
+00457_chirp.wav,chirp,1.929,exp 1070->6922
+00458_vowel.wav,vowel,0.696,/u/ f0=152
+00459_word.wav,word,1.263,u-fric-a
+00460_noise.wav,noise,1.901,brown
+00461_pluck.wav,pluck,0.546,f0=138
+00462_tone.wav,tone,1.563,freqs=3748
+00463_chirp.wav,chirp,1.132,exp 4000->5638
+00464_vowel.wav,vowel,1.624,/a/ f0=132
+00465_word.wav,word,2.439,e-u-u-fric
+00466_noise.wav,noise,0.995,brown
+00467_pluck.wav,pluck,2.822,f0=850
+00468_tone.wav,tone,2.249,freqs=3935/386
+00469_chirp.wav,chirp,0.896,linear 1381->1417
+00470_vowel.wav,vowel,1.391,/o/ f0=196
+00471_word.wav,word,1.246,o-fric
+00472_noise.wav,noise,0.970,pink
+00473_pluck.wav,pluck,2.067,f0=123
+00474_tone.wav,tone,0.608,freqs=3472/3780/882
+00475_chirp.wav,chirp,0.848,exp 188->5470
+00476_vowel.wav,vowel,1.190,/e/ f0=106
+00477_word.wav,word,1.070,e-fric
+00478_noise.wav,noise,2.797,pink
+00479_pluck.wav,pluck,1.673,f0=484
+00480_tone.wav,tone,1.850,freqs=1607/3638/252
+00481_chirp.wav,chirp,2.458,exp 5399->4654
+00482_vowel.wav,vowel,0.985,/e/ f0=208
+00483_word.wav,word,1.132,o-fric-e-i
+00484_noise.wav,noise,1.905,brown
+00485_pluck.wav,pluck,0.536,f0=753
+00486_tone.wav,tone,2.348,freqs=145
+00487_chirp.wav,chirp,2.120,linear 2242->2263
+00488_vowel.wav,vowel,1.601,/o/ f0=129
+00489_word.wav,word,1.350,u-a
+00490_noise.wav,noise,2.287,pink
+00491_pluck.wav,pluck,1.412,f0=802
+00492_tone.wav,tone,1.895,freqs=2079/1754
+00493_chirp.wav,chirp,2.998,linear 2186->5381
+00494_vowel.wav,vowel,1.408,/e/ f0=180
+00495_word.wav,word,2.558,u-fric-e
+00496_noise.wav,noise,0.938,pink
+00497_pluck.wav,pluck,2.399,f0=590
+00498_tone.wav,tone,0.771,freqs=1684/978/2682
+00499_chirp.wav,chirp,2.469,linear 666->4756
+00500_vowel.wav,vowel,0.876,/u/ f0=211
+00501_word.wav,word,2.988,i-fric
+00502_noise.wav,noise,0.869,pink
+00503_pluck.wav,pluck,2.215,f0=875
+00504_tone.wav,tone,1.001,freqs=1287
+00505_chirp.wav,chirp,0.656,exp 3138->1466
+00506_vowel.wav,vowel,2.269,/u/ f0=224
+00507_word.wav,word,1.474,i-fric-o
+00508_noise.wav,noise,1.999,white
+00509_pluck.wav,pluck,1.649,f0=879
+00510_tone.wav,tone,1.068,freqs=852/710/399
+00511_chirp.wav,chirp,1.775,linear 6532->6169
+00512_vowel.wav,vowel,2.104,/a/ f0=170
+00513_word.wav,word,2.968,u-u
+00514_noise.wav,noise,2.621,white
+00515_pluck.wav,pluck,0.850,f0=689
+00516_tone.wav,tone,1.019,freqs=2709/1214
+00517_chirp.wav,chirp,2.196,exp 374->2215
+00518_vowel.wav,vowel,0.957,/e/ f0=135
+00519_word.wav,word,1.805,i-fric-u
+00520_noise.wav,noise,1.322,white
+00521_pluck.wav,pluck,1.395,f0=837
+00522_tone.wav,tone,2.470,freqs=851/1280/1615
+00523_chirp.wav,chirp,2.206,exp 1283->6060
+00524_vowel.wav,vowel,2.905,/e/ f0=124
+00525_word.wav,word,2.575,e-fric-i
+00526_noise.wav,noise,2.989,white
+00527_pluck.wav,pluck,0.616,f0=192
+00528_tone.wav,tone,1.294,freqs=2132
+00529_chirp.wav,chirp,0.698,linear 440->1162
+00530_vowel.wav,vowel,2.739,/i/ f0=123
+00531_word.wav,word,1.823,i-fric-i-u
+00532_noise.wav,noise,0.880,pink
+00533_pluck.wav,pluck,2.702,f0=139
+00534_tone.wav,tone,2.218,freqs=3367/1962
+00535_chirp.wav,chirp,1.464,linear 3528->3665
+00536_vowel.wav,vowel,2.353,/e/ f0=139
+00537_word.wav,word,0.942,i-u-a
+00538_noise.wav,noise,0.793,pink
+00539_pluck.wav,pluck,2.859,f0=548
+00540_tone.wav,tone,1.334,freqs=629
+00541_chirp.wav,chirp,1.761,linear 6759->4476
+00542_vowel.wav,vowel,0.689,/u/ f0=205
+00543_word.wav,word,2.975,u-fric
+00544_noise.wav,noise,1.826,pink
+00545_pluck.wav,pluck,1.088,f0=751
+00546_tone.wav,tone,1.161,freqs=1862/3749
+00547_chirp.wav,chirp,2.175,linear 1294->4894
+00548_vowel.wav,vowel,0.662,/o/ f0=129
+00549_word.wav,word,2.546,e-fric
+00550_noise.wav,noise,2.335,pink
+00551_pluck.wav,pluck,2.950,f0=771
+00552_tone.wav,tone,0.563,freqs=2647/2121
+00553_chirp.wav,chirp,0.788,exp 5803->4004
+00554_vowel.wav,vowel,2.307,/e/ f0=148
+00555_word.wav,word,0.970,i-i-e
+00556_noise.wav,noise,0.941,white
+00557_pluck.wav,pluck,2.096,f0=331
+00558_tone.wav,tone,1.127,freqs=1580/1040
+00559_chirp.wav,chirp,2.823,exp 2921->5607
+00560_vowel.wav,vowel,2.420,/u/ f0=184
+00561_word.wav,word,2.404,i-fric-o-fric
+00562_noise.wav,noise,0.649,pink
+00563_pluck.wav,pluck,2.822,f0=470
+00564_tone.wav,tone,0.777,freqs=1086/3468/3757
+00565_chirp.wav,chirp,2.520,exp 2103->2033
+00566_vowel.wav,vowel,1.949,/o/ f0=191
+00567_word.wav,word,2.412,a-fric-u
+00568_noise.wav,noise,1.693,pink
+00569_pluck.wav,pluck,1.853,f0=630
+00570_tone.wav,tone,1.877,freqs=2975
+00571_chirp.wav,chirp,2.945,exp 3935->4171
+00572_vowel.wav,vowel,0.853,/u/ f0=222
+00573_word.wav,word,1.758,e-a-e-o
+00574_noise.wav,noise,2.416,white
+00575_pluck.wav,pluck,2.277,f0=588
+00576_tone.wav,tone,1.242,freqs=1585
+00577_chirp.wav,chirp,1.936,linear 584->4786
+00578_vowel.wav,vowel,2.528,/e/ f0=156
+00579_word.wav,word,2.624,a-o-o-fric
+00580_noise.wav,noise,2.478,pink
+00581_pluck.wav,pluck,2.230,f0=267
+00582_tone.wav,tone,2.596,freqs=3666/1597
+00583_chirp.wav,chirp,2.149,linear 4427->6126
+00584_vowel.wav,vowel,2.623,/i/ f0=220
+00585_word.wav,word,2.467,a-fric
+00586_noise.wav,noise,2.692,pink
+00587_pluck.wav,pluck,2.439,f0=129
+00588_tone.wav,tone,1.169,freqs=154/3727/3666
+00589_chirp.wav,chirp,1.748,exp 6308->814
+00590_vowel.wav,vowel,2.720,/e/ f0=181
+00591_word.wav,word,0.924,i-fric-a
+00592_noise.wav,noise,0.643,brown
+00593_pluck.wav,pluck,0.512,f0=676
+00594_tone.wav,tone,1.698,freqs=792/1507
+00595_chirp.wav,chirp,2.698,exp 4627->6718
+00596_vowel.wav,vowel,1.726,/a/ f0=210
+00597_word.wav,word,2.176,o-e-i
+00598_noise.wav,noise,1.855,white
+00599_pluck.wav,pluck,2.691,f0=232
+00600_tone.wav,tone,2.001,freqs=2975/2775/1433
+00601_chirp.wav,chirp,0.749,exp 6518->6101
+00602_vowel.wav,vowel,2.044,/e/ f0=109
+00603_word.wav,word,2.271,i-e-u-fric
+00604_noise.wav,noise,2.613,white
+00605_pluck.wav,pluck,0.827,f0=366
+00606_tone.wav,tone,0.630,freqs=3086/147
+00607_chirp.wav,chirp,2.539,linear 3108->5582
+00608_vowel.wav,vowel,2.854,/a/ f0=162
+00609_word.wav,word,2.554,i-i-i-fric
+00610_noise.wav,noise,0.901,pink
+00611_pluck.wav,pluck,1.902,f0=107
+00612_tone.wav,tone,2.434,freqs=1306
+00613_chirp.wav,chirp,1.500,linear 4888->3959
+00614_vowel.wav,vowel,2.446,/i/ f0=216
+00615_word.wav,word,0.522,i-fric-i
+00616_noise.wav,noise,2.187,brown
+00617_pluck.wav,pluck,2.258,f0=199
+00618_tone.wav,tone,1.303,freqs=647
+00619_chirp.wav,chirp,2.026,linear 2548->5976
+00620_vowel.wav,vowel,2.785,/u/ f0=160
+00621_word.wav,word,2.047,e-fric
+00622_noise.wav,noise,0.606,white
+00623_pluck.wav,pluck,2.517,f0=852
+00624_tone.wav,tone,1.140,freqs=2027/1135/1879
+00625_chirp.wav,chirp,2.944,exp 6001->965
+00626_vowel.wav,vowel,2.445,/o/ f0=108
+00627_word.wav,word,0.998,o-fric
+00628_noise.wav,noise,2.467,pink
+00629_pluck.wav,pluck,2.802,f0=412
+00630_tone.wav,tone,2.282,freqs=1126
+00631_chirp.wav,chirp,0.546,exp 2038->766
+00632_vowel.wav,vowel,1.332,/u/ f0=221
+00633_word.wav,word,0.619,e-fric
+00634_noise.wav,noise,0.714,brown
+00635_pluck.wav,pluck,1.353,f0=425
+00636_tone.wav,tone,0.599,freqs=2267/1174
+00637_chirp.wav,chirp,0.503,exp 636->3730
+00638_vowel.wav,vowel,2.742,/u/ f0=214
+00639_word.wav,word,0.648,i-fric
+00640_noise.wav,noise,0.870,pink
+00641_pluck.wav,pluck,1.634,f0=129
+00642_tone.wav,tone,1.439,freqs=2930/3209/1889
+00643_chirp.wav,chirp,2.064,exp 4909->1674
+00644_vowel.wav,vowel,1.338,/e/ f0=234
+00645_word.wav,word,1.185,o-o-e-o
+00646_noise.wav,noise,0.577,white
+00647_pluck.wav,pluck,1.427,f0=393
+00648_tone.wav,tone,1.290,freqs=2691/2400/2083
+00649_chirp.wav,chirp,1.691,linear 1555->6396
+00650_vowel.wav,vowel,1.435,/i/ f0=144
+00651_word.wav,word,0.537,a-fric-o-u
+00652_noise.wav,noise,1.796,white
+00653_pluck.wav,pluck,0.691,f0=832
+00654_tone.wav,tone,2.068,freqs=1822/1922/2316
+00655_chirp.wav,chirp,2.279,exp 2552->5068
+00656_vowel.wav,vowel,2.797,/i/ f0=226
+00657_word.wav,word,1.054,u-fric
+00658_noise.wav,noise,1.761,white
+00659_pluck.wav,pluck,1.478,f0=131
+00660_tone.wav,tone,0.732,freqs=3476/3215/3160
+00661_chirp.wav,chirp,2.432,exp 5410->4999
+00662_vowel.wav,vowel,1.876,/o/ f0=178
+00663_word.wav,word,0.891,e-a-o
+00664_noise.wav,noise,2.634,white
+00665_pluck.wav,pluck,1.095,f0=189
+00666_tone.wav,tone,0.771,freqs=2984/3270
+00667_chirp.wav,chirp,2.144,linear 2447->5324
+00668_vowel.wav,vowel,2.454,/i/ f0=165
+00669_word.wav,word,2.137,a-fric-i-fric
+00670_noise.wav,noise,1.212,brown
+00671_pluck.wav,pluck,2.340,f0=882
+00672_tone.wav,tone,1.344,freqs=716/1375/2239
+00673_chirp.wav,chirp,2.368,exp 547->4691
+00674_vowel.wav,vowel,2.067,/o/ f0=174
+00675_word.wav,word,1.304,o-i-a-fric
+00676_noise.wav,noise,1.423,white
+00677_pluck.wav,pluck,2.338,f0=211
+00678_tone.wav,tone,1.401,freqs=3415
+00679_chirp.wav,chirp,0.993,exp 3282->4781
+00680_vowel.wav,vowel,2.557,/i/ f0=170
+00681_word.wav,word,1.781,a-fric
+00682_noise.wav,noise,1.514,pink
+00683_pluck.wav,pluck,1.601,f0=829
+00684_tone.wav,tone,1.538,freqs=2081/816/1761
+00685_chirp.wav,chirp,2.518,exp 1712->3195
+00686_vowel.wav,vowel,2.685,/e/ f0=135
+00687_word.wav,word,2.115,e-o-i-u
+00688_noise.wav,noise,0.900,brown
+00689_pluck.wav,pluck,2.510,f0=154
+00690_tone.wav,tone,1.700,freqs=3545
+00691_chirp.wav,chirp,1.110,linear 3587->2264
+00692_vowel.wav,vowel,1.825,/o/ f0=162
+00693_word.wav,word,2.247,a-o-o-fric
+00694_noise.wav,noise,2.057,pink
+00695_pluck.wav,pluck,1.563,f0=665
+00696_tone.wav,tone,2.455,freqs=409
+00697_chirp.wav,chirp,2.435,exp 6687->3794
+00698_vowel.wav,vowel,2.815,/a/ f0=104
+00699_word.wav,word,1.278,a-fric
+00700_noise.wav,noise,1.783,brown
+00701_pluck.wav,pluck,1.787,f0=579
+00702_tone.wav,tone,1.438,freqs=1307
+00703_chirp.wav,chirp,1.946,exp 2122->4333
+00704_vowel.wav,vowel,2.582,/e/ f0=115
+00705_word.wav,word,2.099,e-o
+00706_noise.wav,noise,1.929,brown
+00707_pluck.wav,pluck,2.975,f0=392
+00708_tone.wav,tone,0.815,freqs=1347/1290
+00709_chirp.wav,chirp,2.192,linear 4093->4476
+00710_vowel.wav,vowel,1.902,/i/ f0=86
+00711_word.wav,word,2.007,a-fric
+00712_noise.wav,noise,1.912,white
+00713_pluck.wav,pluck,2.263,f0=511
+00714_tone.wav,tone,1.138,freqs=476/580
+00715_chirp.wav,chirp,1.460,linear 1350->2018
+00716_vowel.wav,vowel,2.260,/o/ f0=174
+00717_word.wav,word,0.918,a-u-e-fric
+00718_noise.wav,noise,1.227,pink
+00719_pluck.wav,pluck,2.441,f0=301
+00720_tone.wav,tone,1.084,freqs=1677/2490/3368
+00721_chirp.wav,chirp,2.990,linear 6282->3036
+00722_vowel.wav,vowel,0.543,/u/ f0=159
+00723_word.wav,word,1.050,e-fric-i
+00724_noise.wav,noise,0.931,brown
+00725_pluck.wav,pluck,2.295,f0=512
+00726_tone.wav,tone,1.780,freqs=2575/3690/1297
+00727_chirp.wav,chirp,2.973,linear 1115->5679
+00728_vowel.wav,vowel,2.366,/i/ f0=240
+00729_word.wav,word,2.284,u-i
+00730_noise.wav,noise,1.556,brown
+00731_pluck.wav,pluck,1.167,f0=757
+00732_tone.wav,tone,1.013,freqs=2852/891/3010
+00733_chirp.wav,chirp,0.788,exp 6120->6196
+00734_vowel.wav,vowel,0.988,/e/ f0=110
+00735_word.wav,word,2.041,a-e
+00736_noise.wav,noise,0.704,white
+00737_pluck.wav,pluck,1.900,f0=101
+00738_tone.wav,tone,2.690,freqs=2024/2323/1537
+00739_chirp.wav,chirp,2.775,exp 4764->238
+00740_vowel.wav,vowel,2.223,/o/ f0=237
+00741_word.wav,word,2.627,i-fric-u
+00742_noise.wav,noise,1.485,white
+00743_pluck.wav,pluck,2.037,f0=170
+00744_tone.wav,tone,2.545,freqs=2680/1175/1005
+00745_chirp.wav,chirp,2.754,linear 1248->183
+00746_vowel.wav,vowel,2.331,/i/ f0=146
+00747_word.wav,word,1.065,e-fric-u
+00748_noise.wav,noise,0.635,white
+00749_pluck.wav,pluck,1.542,f0=312
+00750_tone.wav,tone,1.778,freqs=829
+00751_chirp.wav,chirp,1.734,exp 1618->3348
+00752_vowel.wav,vowel,2.360,/e/ f0=101
+00753_word.wav,word,2.468,i-o-i
+00754_noise.wav,noise,0.679,white
+00755_pluck.wav,pluck,2.476,f0=299
+00756_tone.wav,tone,2.412,freqs=1695/1655/2538
+00757_chirp.wav,chirp,0.629,exp 3147->680
+00758_vowel.wav,vowel,2.736,/u/ f0=183
+00759_word.wav,word,1.052,i-fric-u
+00760_noise.wav,noise,2.725,white
+00761_pluck.wav,pluck,1.142,f0=152
+00762_tone.wav,tone,0.782,freqs=969/2467/1082
+00763_chirp.wav,chirp,0.775,linear 4714->4838
+00764_vowel.wav,vowel,0.589,/o/ f0=159
+00765_word.wav,word,0.740,a-u
+00766_noise.wav,noise,2.925,white
+00767_pluck.wav,pluck,1.725,f0=674
+00768_tone.wav,tone,1.278,freqs=3096
+00769_chirp.wav,chirp,1.677,linear 1445->271
+00770_vowel.wav,vowel,0.529,/u/ f0=188
+00771_word.wav,word,1.885,u-u
+00772_noise.wav,noise,1.307,brown
+00773_pluck.wav,pluck,1.663,f0=526
+00774_tone.wav,tone,0.790,freqs=1609/665/3271
+00775_chirp.wav,chirp,2.071,exp 1700->3427
+00776_vowel.wav,vowel,0.593,/i/ f0=139
+00777_word.wav,word,2.950,e-i-i-e
+00778_noise.wav,noise,1.277,brown
+00779_pluck.wav,pluck,1.252,f0=615
+00780_tone.wav,tone,1.116,freqs=1065/2549/209
+00781_chirp.wav,chirp,0.566,linear 3054->2236
+00782_vowel.wav,vowel,2.738,/u/ f0=229
+00783_word.wav,word,1.224,a-fric
+00784_noise.wav,noise,2.763,pink
+00785_pluck.wav,pluck,1.997,f0=675
+00786_tone.wav,tone,2.868,freqs=2652
+00787_chirp.wav,chirp,2.281,linear 2835->3338
+00788_vowel.wav,vowel,0.720,/e/ f0=164
+00789_word.wav,word,2.858,e-fric-u
+00790_noise.wav,noise,1.272,brown
+00791_pluck.wav,pluck,1.523,f0=858
+00792_tone.wav,tone,2.172,freqs=3548/3925
+00793_chirp.wav,chirp,0.679,linear 5574->214
+00794_vowel.wav,vowel,2.841,/e/ f0=155
+00795_word.wav,word,1.338,a-fric
+00796_noise.wav,noise,0.685,pink
+00797_pluck.wav,pluck,1.376,f0=504
+00798_tone.wav,tone,2.200,freqs=2859/1350
+00799_chirp.wav,chirp,2.991,linear 4023->4039
+00800_vowel.wav,vowel,2.033,/u/ f0=190
+00801_word.wav,word,2.870,o-o-a-fric
+00802_noise.wav,noise,2.247,pink
+00803_pluck.wav,pluck,2.243,f0=440
+00804_tone.wav,tone,1.672,freqs=885
+00805_chirp.wav,chirp,1.024,exp 6566->1314
+00806_vowel.wav,vowel,1.202,/o/ f0=189
+00807_word.wav,word,1.491,u-fric-e
+00808_noise.wav,noise,0.664,brown
+00809_pluck.wav,pluck,2.778,f0=779
+00810_tone.wav,tone,0.971,freqs=2095/153/3804
+00811_chirp.wav,chirp,1.312,linear 3551->1211
+00812_vowel.wav,vowel,2.653,/e/ f0=227
+00813_word.wav,word,1.366,u-fric
+00814_noise.wav,noise,2.691,pink
+00815_pluck.wav,pluck,2.785,f0=420
+00816_tone.wav,tone,2.608,freqs=1121/2119
+00817_chirp.wav,chirp,1.100,linear 5479->3608
+00818_vowel.wav,vowel,1.971,/e/ f0=198
+00819_word.wav,word,2.800,o-fric-a-i
+00820_noise.wav,noise,2.357,white
+00821_pluck.wav,pluck,2.127,f0=497
+00822_tone.wav,tone,2.888,freqs=1370
+00823_chirp.wav,chirp,1.407,exp 4183->2302
+00824_vowel.wav,vowel,1.777,/o/ f0=85
+00825_word.wav,word,1.488,i-fric-u-fric
+00826_noise.wav,noise,1.591,pink
+00827_pluck.wav,pluck,1.319,f0=431
+00828_tone.wav,tone,2.888,freqs=3115/3645
+00829_chirp.wav,chirp,0.603,linear 3997->6055
+00830_vowel.wav,vowel,2.988,/e/ f0=103
+00831_word.wav,word,2.708,e-fric-e
+00832_noise.wav,noise,2.863,brown
+00833_pluck.wav,pluck,2.805,f0=750
+00834_tone.wav,tone,0.911,freqs=2911/902
+00835_chirp.wav,chirp,0.700,exp 584->6204
+00836_vowel.wav,vowel,2.138,/e/ f0=203
+00837_word.wav,word,0.927,i-fric-o
+00838_noise.wav,noise,2.725,white
+00839_pluck.wav,pluck,1.177,f0=887
+00840_tone.wav,tone,1.234,freqs=958/2431
+00841_chirp.wav,chirp,1.436,linear 755->980
+00842_vowel.wav,vowel,2.642,/i/ f0=213
+00843_word.wav,word,1.845,o-fric
+00844_noise.wav,noise,0.721,pink
+00845_pluck.wav,pluck,1.296,f0=312
+00846_tone.wav,tone,2.098,freqs=2123/258
+00847_chirp.wav,chirp,1.163,exp 1529->6172
+00848_vowel.wav,vowel,2.327,/i/ f0=125
+00849_word.wav,word,2.282,a-fric
+00850_noise.wav,noise,1.487,pink
+00851_pluck.wav,pluck,1.316,f0=498
+00852_tone.wav,tone,2.148,freqs=248
+00853_chirp.wav,chirp,0.550,linear 5620->5699
+00854_vowel.wav,vowel,1.634,/i/ f0=224
+00855_word.wav,word,0.660,e-o
+00856_noise.wav,noise,2.766,white
+00857_pluck.wav,pluck,2.409,f0=281
+00858_tone.wav,tone,1.771,freqs=824
+00859_chirp.wav,chirp,2.516,exp 1290->2098
+00860_vowel.wav,vowel,2.773,/i/ f0=197
+00861_word.wav,word,1.126,e-fric
+00862_noise.wav,noise,2.214,white
+00863_pluck.wav,pluck,2.775,f0=273
+00864_tone.wav,tone,2.978,freqs=1895
+00865_chirp.wav,chirp,1.898,exp 1293->2116
+00866_vowel.wav,vowel,1.307,/i/ f0=253
+00867_word.wav,word,0.977,o-fric
+00868_noise.wav,noise,2.226,brown
+00869_pluck.wav,pluck,1.295,f0=542
+00870_tone.wav,tone,1.059,freqs=1847/1273
+00871_chirp.wav,chirp,0.636,linear 4137->4205
+00872_vowel.wav,vowel,2.370,/o/ f0=254
+00873_word.wav,word,2.927,i-fric-i
+00874_noise.wav,noise,0.720,brown
+00875_pluck.wav,pluck,0.953,f0=494
+00876_tone.wav,tone,2.414,freqs=164/2772
+00877_chirp.wav,chirp,1.733,linear 2565->6049
+00878_vowel.wav,vowel,0.754,/i/ f0=234
+00879_word.wav,word,2.197,e-fric-u
+00880_noise.wav,noise,1.486,pink
+00881_pluck.wav,pluck,1.670,f0=720
+00882_tone.wav,tone,1.401,freqs=3981/1357/3646
+00883_chirp.wav,chirp,2.308,exp 1534->4087
+00884_vowel.wav,vowel,1.833,/u/ f0=231
+00885_word.wav,word,2.848,o-u-o-i
+00886_noise.wav,noise,2.643,brown
+00887_pluck.wav,pluck,0.554,f0=313
+00888_tone.wav,tone,1.841,freqs=1535/3669/3904
+00889_chirp.wav,chirp,1.381,exp 3291->3699
+00890_vowel.wav,vowel,1.892,/a/ f0=184
+00891_word.wav,word,1.930,i-fric-o
+00892_noise.wav,noise,1.648,pink
+00893_pluck.wav,pluck,1.079,f0=229
+00894_tone.wav,tone,2.586,freqs=2114
+00895_chirp.wav,chirp,1.746,linear 3053->1056
+00896_vowel.wav,vowel,2.911,/u/ f0=232
+00897_word.wav,word,2.813,o-fric-i-fric
+00898_noise.wav,noise,1.522,pink
+00899_pluck.wav,pluck,2.381,f0=418
+00900_tone.wav,tone,1.724,freqs=2180/2164
+00901_chirp.wav,chirp,1.670,linear 2264->5395
+00902_vowel.wav,vowel,0.851,/a/ f0=218
+00903_word.wav,word,1.995,o-fric-o
+00904_noise.wav,noise,2.611,pink
+00905_pluck.wav,pluck,2.228,f0=731
+00906_tone.wav,tone,2.977,freqs=1282
+00907_chirp.wav,chirp,0.585,exp 4200->4806
+00908_vowel.wav,vowel,0.811,/a/ f0=130
+00909_word.wav,word,1.419,o-fric-i
+00910_noise.wav,noise,1.707,brown
+00911_pluck.wav,pluck,0.813,f0=341
+00912_tone.wav,tone,2.731,freqs=1335/2616/3463
+00913_chirp.wav,chirp,0.505,linear 1837->1967
+00914_vowel.wav,vowel,1.916,/e/ f0=169
+00915_word.wav,word,1.806,u-fric-o-u
+00916_noise.wav,noise,0.947,pink
+00917_pluck.wav,pluck,2.189,f0=328
+00918_tone.wav,tone,2.192,freqs=957/515
+00919_chirp.wav,chirp,1.750,exp 687->4716
+00920_vowel.wav,vowel,2.761,/u/ f0=216
+00921_word.wav,word,1.151,u-e-u
+00922_noise.wav,noise,1.042,brown
+00923_pluck.wav,pluck,0.881,f0=105
+00924_tone.wav,tone,1.675,freqs=2504/3860
+00925_chirp.wav,chirp,1.369,exp 6021->2857
+00926_vowel.wav,vowel,0.509,/a/ f0=255
+00927_word.wav,word,1.453,e-fric
+00928_noise.wav,noise,1.158,white
+00929_pluck.wav,pluck,1.496,f0=622
+00930_tone.wav,tone,2.634,freqs=1831/1115/937
+00931_chirp.wav,chirp,1.650,exp 2756->993
+00932_vowel.wav,vowel,0.749,/o/ f0=258
+00933_word.wav,word,2.736,o-fric
+00934_noise.wav,noise,0.671,pink
+00935_pluck.wav,pluck,1.310,f0=542
+00936_tone.wav,tone,0.771,freqs=2203/3043
+00937_chirp.wav,chirp,2.470,linear 4526->408
+00938_vowel.wav,vowel,2.496,/e/ f0=175
+00939_word.wav,word,1.855,e-u-i-a
+00940_noise.wav,noise,2.438,white
+00941_pluck.wav,pluck,1.846,f0=799
+00942_tone.wav,tone,2.895,freqs=337
+00943_chirp.wav,chirp,1.592,exp 6920->5978
+00944_vowel.wav,vowel,2.304,/i/ f0=220
+00945_word.wav,word,2.813,u-fric-a
+00946_noise.wav,noise,1.829,white
+00947_pluck.wav,pluck,2.566,f0=617
+00948_tone.wav,tone,2.879,freqs=863/2546
+00949_chirp.wav,chirp,2.798,linear 6042->4410
+00950_vowel.wav,vowel,1.582,/a/ f0=236
+00951_word.wav,word,0.794,a-e
+00952_noise.wav,noise,1.824,pink
+00953_pluck.wav,pluck,2.314,f0=714
+00954_tone.wav,tone,2.378,freqs=1530
+00955_chirp.wav,chirp,1.956,exp 2569->689
+00956_vowel.wav,vowel,2.385,/u/ f0=119
+00957_word.wav,word,0.549,a-e
+00958_noise.wav,noise,2.902,brown
+00959_pluck.wav,pluck,2.086,f0=651
+00960_tone.wav,tone,1.709,freqs=576/501/2400
+00961_chirp.wav,chirp,2.658,exp 4390->1731
+00962_vowel.wav,vowel,0.571,/e/ f0=214
+00963_word.wav,word,1.910,i-fric-i
+00964_noise.wav,noise,0.900,pink
+00965_pluck.wav,pluck,1.121,f0=806
+00966_tone.wav,tone,0.820,freqs=3771
+00967_chirp.wav,chirp,2.477,exp 4345->248
+00968_vowel.wav,vowel,1.009,/u/ f0=216
+00969_word.wav,word,1.301,e-i-a-fric
+00970_noise.wav,noise,1.091,pink
+00971_pluck.wav,pluck,2.219,f0=218
+00972_tone.wav,tone,2.645,freqs=3459/142
+00973_chirp.wav,chirp,0.523,linear 6387->1495
+00974_vowel.wav,vowel,2.355,/a/ f0=171
+00975_word.wav,word,1.615,a-fric
+00976_noise.wav,noise,2.409,white
+00977_pluck.wav,pluck,2.514,f0=739
+00978_tone.wav,tone,1.782,freqs=3859
+00979_chirp.wav,chirp,1.136,exp 5284->3074
+00980_vowel.wav,vowel,2.922,/u/ f0=218
+00981_word.wav,word,2.268,i-i-a-u
+00982_noise.wav,noise,0.988,pink
+00983_pluck.wav,pluck,2.610,f0=376
+00984_tone.wav,tone,0.808,freqs=935
+00985_chirp.wav,chirp,2.982,exp 2469->4446
+00986_vowel.wav,vowel,1.555,/u/ f0=161
+00987_word.wav,word,2.508,a-fric-i-e
+00988_noise.wav,noise,0.754,pink
+00989_pluck.wav,pluck,0.994,f0=538
+00990_tone.wav,tone,2.378,freqs=2825/2707/173
+00991_chirp.wav,chirp,0.794,linear 2937->4022
+00992_vowel.wav,vowel,0.613,/i/ f0=130
+00993_word.wav,word,1.169,o-fric
+00994_noise.wav,noise,1.326,white
+00995_pluck.wav,pluck,0.501,f0=482
+00996_tone.wav,tone,1.738,freqs=395/1379
+00997_chirp.wav,chirp,2.542,exp 1788->3055
+00998_vowel.wav,vowel,2.799,/i/ f0=151
+00999_word.wav,word,1.948,o-a

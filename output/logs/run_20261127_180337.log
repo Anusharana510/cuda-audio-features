@@ -1,0 +1,194 @@
+Run started Fri 27 Nov 2026 06:03:37 PM UTC
+Fri Nov 27 18:03:37 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 560.28.03              Driver Version: 560.28.03      CUDA Version: 12.6     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L4                      On  |   00000000:3C:00.0 Off |                    0 |
+| N/A   47C    P0             27W /   72W |    1265MiB /  23034MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
++-----------------------------------------------------------------------------------------+
+Cuda compilation tools, release 11.3, V11.3.109
+Build cuda_11.3.r11.3/compiler.29920130_0
+make: Nothing to be done for 'all'.
+Usage: audio_features --input_dir DIR [options]
+
+Batched GPU extraction of log-mel spectrograms and MFCCs from WAV files.
+
+################ Generate 1000 synthetic clips
++ python3 scripts/generate_signals.py --out data/synthetic --count 1000
+  generated 200/1000
+  generated 400/1000
+  generated 600/1000
+  generated 800/1000
+  generated 1000/1000
+Wrote 1000 clips (1773 s of audio) to data/synthetic
+
+################ Main run: all synthetic clips, 4 streams, CPU baseline + full verify
++ ./bin/audio_features --input_dir data/synthetic --output_dir output/synthetic --timing_csv output/timing.csv --label main_4streams --streams 4 --verify -1 --cpu_baseline --save 24
+=== GPU audio feature extraction ===
+Device       : NVIDIA L4 (compute 8.9, 58 SMs, 22593 MiB, CUDA runtime 11.3)
+Input        : data/synthetic
+Features     : 16000 Hz, n_fft=512, win=400, hop=160, 40 mels, 13 MFCC, CMVN=on
+Loaded       : 1000 files, 1772.9 s of audio, 175290 frames (369 ms disk read)
+GPU          : 23.49 ms for 1000 files in 22 batches on 4 streams -> 42575 files/s, 75483x real time
+GPU stages   : H2D 4.48 | frame 1.26 | cuFFT 1.00 | mel+log+DCT 2.53 | CMVN 0.21 | D2H 3.06  (ms, summed over batches)
+Verify       : 1000 files vs CPU, max |err| log-mel 9.73e-02, MFCC 3.26e-02 -> PASS
+CPU baseline : 1409.22 ms single-threaded -> GPU speedup 60.0x (end to end, including transfers)
+Outputs      : 24 feature files in output/synthetic/features, per-file CSV, timing row in output/timing.csv
+
+################ Stream sweep: 1 stream(s)
++ ./bin/audio_features --input_dir data/synthetic --output_dir output/sweep --timing_csv output/timing.csv --label streams_1 --streams 1 --verify 0 --save 0
+=== GPU audio feature extraction ===
+Device       : NVIDIA L4 (compute 8.9, 58 SMs, 22593 MiB, CUDA runtime 11.3)
+Input        : data/synthetic
+Features     : 16000 Hz, n_fft=512, win=400, hop=160, 40 mels, 13 MFCC, CMVN=on
+Loaded       : 1000 files, 1772.9 s of audio, 175290 frames (366 ms disk read)
+GPU          : 34.05 ms for 1000 files in 22 batches on 1 streams -> 29372 files/s, 52074x real time
+GPU stages   : H2D 4.44 | frame 0.58 | cuFFT 0.75 | mel+log+DCT 2.52 | CMVN 0.19 | D2H 2.98  (ms, summed over batches)
+Outputs      : 0 feature files in output/sweep/features, per-file CSV, timing row in output/timing.csv
+
+################ Stream sweep: 2 stream(s)
++ ./bin/audio_features --input_dir data/synthetic --output_dir output/sweep --timing_csv output/timing.csv --label streams_2 --streams 2 --verify 0 --save 0
+=== GPU audio feature extraction ===
+Device       : NVIDIA L4 (compute 8.9, 58 SMs, 22593 MiB, CUDA runtime 11.3)
+Input        : data/synthetic
+Features     : 16000 Hz, n_fft=512, win=400, hop=160, 40 mels, 13 MFCC, CMVN=on
+Loaded       : 1000 files, 1772.9 s of audio, 175290 frames (370 ms disk read)
+GPU          : 23.35 ms for 1000 files in 22 batches on 2 streams -> 42825 files/s, 75927x real time
+GPU stages   : H2D 4.47 | frame 1.26 | cuFFT 1.01 | mel+log+DCT 2.51 | CMVN 0.20 | D2H 3.02  (ms, summed over batches)
+Outputs      : 0 feature files in output/sweep/features, per-file CSV, timing row in output/timing.csv
+
+################ Stream sweep: 8 stream(s)
++ ./bin/audio_features --input_dir data/synthetic --output_dir output/sweep --timing_csv output/timing.csv --label streams_8 --streams 8 --verify 0 --save 0
+=== GPU audio feature extraction ===
+Device       : NVIDIA L4 (compute 8.9, 58 SMs, 22593 MiB, CUDA runtime 11.3)
+Input        : data/synthetic
+Features     : 16000 Hz, n_fft=512, win=400, hop=160, 40 mels, 13 MFCC, CMVN=on
+Loaded       : 1000 files, 1772.9 s of audio, 175290 frames (364 ms disk read)
+GPU          : 25.22 ms for 1000 files in 22 batches on 8 streams -> 39643 files/s, 70285x real time
+GPU stages   : H2D 4.50 | frame 1.30 | cuFFT 1.00 | mel+log+DCT 2.55 | CMVN 0.23 | D2H 3.13  (ms, summed over batches)
+Outputs      : 0 feature files in output/sweep/features, per-file CSV, timing row in output/timing.csv
+
+################ Batch sweep: 512 frames per batch
++ ./bin/audio_features --input_dir data/synthetic --output_dir output/sweep --timing_csv output/timing.csv --label batch_512 --batch_frames 512 --verify 0 --save 0
+=== GPU audio feature extraction ===
+Device       : NVIDIA L4 (compute 8.9, 58 SMs, 22593 MiB, CUDA runtime 11.3)
+Input        : data/synthetic
+Features     : 16000 Hz, n_fft=512, win=400, hop=160, 40 mels, 13 MFCC, CMVN=on
+Loaded       : 1000 files, 1772.9 s of audio, 175290 frames (367 ms disk read)
+GPU          : 38.46 ms for 1000 files in 426 batches on 4 streams -> 26004 files/s, 46104x real time
+GPU stages   : H2D 7.30 | frame 3.62 | cuFFT 2.35 | mel+log+DCT 4.97 | CMVN 3.09 | D2H 6.25  (ms, summed over batches)
+Outputs      : 0 feature files in output/sweep/features, per-file CSV, timing row in output/timing.csv
+
+################ Batch sweep: 2048 frames per batch
++ ./bin/audio_features --input_dir data/synthetic --output_dir output/sweep --timing_csv output/timing.csv --label batch_2048 --batch_frames 2048 --verify 0 --save 0
+=== GPU audio feature extraction ===
+Device       : NVIDIA L4 (compute 8.9, 58 SMs, 22593 MiB, CUDA runtime 11.3)
+Input        : data/synthetic
+Features     : 16000 Hz, n_fft=512, win=400, hop=160, 40 mels, 13 MFCC, CMVN=on
+Loaded       : 1000 files, 1772.9 s of audio, 175290 frames (364 ms disk read)
+GPU          : 26.40 ms for 1000 files in 90 batches on 4 streams -> 37881 files/s, 67160x real time
+GPU stages   : H2D 4.94 | frame 1.10 | cuFFT 0.91 | mel+log+DCT 3.16 | CMVN 0.73 | D2H 3.47  (ms, summed over batches)
+Outputs      : 0 feature files in output/sweep/features, per-file CSV, timing row in output/timing.csv
+
+################ Batch sweep: 32768 frames per batch
++ ./bin/audio_features --input_dir data/synthetic --output_dir output/sweep --timing_csv output/timing.csv --label batch_32768 --batch_frames 32768 --verify 0 --save 0
+=== GPU audio feature extraction ===
+Device       : NVIDIA L4 (compute 8.9, 58 SMs, 22593 MiB, CUDA runtime 11.3)
+Input        : data/synthetic
+Features     : 16000 Hz, n_fft=512, win=400, hop=160, 40 mels, 13 MFCC, CMVN=on
+Loaded       : 1000 files, 1772.9 s of audio, 175290 frames (365 ms disk read)
+GPU          : 24.45 ms for 1000 files in 6 batches on 4 streams -> 40894 files/s, 72502x real time
+GPU stages   : H2D 4.47 | frame 1.99 | cuFFT 3.87 | mel+log+DCT 3.05 | CMVN 1.06 | D2H 3.36  (ms, summed over batches)
+Outputs      : 0 feature files in output/sweep/features, per-file CSV, timing row in output/timing.csv
+
+################ Wider features: 1024-point FFT, 80 mels, 20 MFCC
++ ./bin/audio_features --input_dir data/synthetic --output_dir output/wide --timing_csv output/timing.csv --label wide_80mel --n_fft 1024 --n_mels 80 --n_mfcc 20 --verify 64 --cpu_baseline --save 4
+=== GPU audio feature extraction ===
+Device       : NVIDIA L4 (compute 8.9, 58 SMs, 22593 MiB, CUDA runtime 11.3)
+Input        : data/synthetic
+Features     : 16000 Hz, n_fft=1024, win=400, hop=160, 80 mels, 20 MFCC, CMVN=on
+Loaded       : 1000 files, 1772.9 s of audio, 175290 frames (364 ms disk read)
+GPU          : 40.36 ms for 1000 files in 22 batches on 4 streams -> 24778 files/s, 43931x real time
+GPU stages   : H2D 4.53 | frame 2.93 | cuFFT 4.66 | mel+log+DCT 5.64 | CMVN 1.26 | D2H 5.81  (ms, summed over batches)
+Verify       : 64 files vs CPU, max |err| log-mel 2.00e-01, MFCC 3.73e-02 -> FAIL
+CPU baseline : 3039.35 ms single-threaded -> GPU speedup 75.3x (end to end, including transfers)
+Outputs      : 4 feature files in output/wide/features, per-file CSV, timing row in output/timing.csv
+!!!! step failed: Wider features: 1024-point FFT, 80 mels, 20 MFCC
+
+################ Fetch Free Spoken Digit Dataset
++ bash scripts/fetch_fsdd.sh data/fsdd
+Cloning into 'data/fsdd_repo'...
+Copied 3000 recordings to data/fsdd
+
+################ Real speech: spoken digits at 8 kHz
++ ./bin/audio_features --input_dir data/fsdd --output_dir output/fsdd --timing_csv output/timing.csv --label fsdd_speech --sample_rate 8000 --n_fft 256 --win_length 200 --hop_length 80 --n_mels 26 --verify -1 --cpu_baseline --save 16
+=== GPU audio feature extraction ===
+Device       : NVIDIA L4 (compute 8.9, 58 SMs, 22593 MiB, CUDA runtime 11.3)
+Input        : data/fsdd
+Features     : 8000 Hz, n_fft=256, win=200, hop=80, 26 mels, 13 MFCC, CMVN=on
+Loaded       : 3000 files, 1312.3 s of audio, 125237 frames (190 ms disk read)
+GPU          : 13.46 ms for 3000 files in 16 batches on 4 streams -> 222884 files/s, 97497x real time
+GPU stages   : H2D 1.75 | frame 0.60 | cuFFT 0.35 | mel+log+DCT 1.30 | CMVN 0.12 | D2H 1.65  (ms, summed over batches)
+Verify       : 3000 files vs CPU, max |err| log-mel 2.87e-04, MFCC 1.38e-04 -> PASS
+CPU baseline : 481.74 ms single-threaded -> GPU speedup 35.8x (end to end, including transfers)
+Outputs      : 16 feature files in output/fsdd/features, per-file CSV, timing row in output/timing.csv
+
+################ Plots for spoken digits
++ python3 scripts/plot_features.py --wav_dir data/fsdd --out output/fsdd
+Plots written to output/fsdd/plots
+
+################ Independent NumPy check of the saved GPU features
++ python3 scripts/numpy_reference.py --wav_dir data/synthetic --features_dir output/synthetic/features
+  00000_tone                   frames=  93 log-mel err=1.82e-02 mfcc err=9.95e-03
+  00001_chirp                  frames= 151 log-mel err=2.78e-02 mfcc err=2.97e-03
+  00002_vowel                  frames= 167 log-mel err=1.15e-04 mfcc err=1.84e-04
+  00003_word                   frames= 123 log-mel err=1.22e-04 mfcc err=8.10e-05
+  00004_noise                  frames= 198 log-mel err=4.34e-06 mfcc err=2.75e-06
+  00005_pluck                  frames= 277 log-mel err=3.18e-04 mfcc err=3.59e-05
+  00006_tone                   frames= 237 log-mel err=2.24e-04 mfcc err=1.60e-04
+  00007_chirp                  frames=  60 log-mel err=6.41e-02 mfcc err=1.92e-02
+  00008_vowel                  frames= 278 log-mel err=1.05e-04 mfcc err=1.57e-04
+  00009_word                   frames=  60 log-mel err=3.32e-03 mfcc err=2.22e-03
+  00010_noise                  frames= 129 log-mel err=4.75e-06 mfcc err=3.35e-06
+  00011_pluck                  frames= 253 log-mel err=3.03e-04 mfcc err=2.75e-05
+  00012_tone                   frames= 109 log-mel err=1.41e-02 mfcc err=5.68e-03
+  00013_chirp                  frames=  92 log-mel err=5.39e-03 mfcc err=1.48e-03
+  00014_vowel                  frames= 111 log-mel err=7.03e-05 mfcc err=1.03e-04
+  00015_word                   frames= 167 log-mel err=7.77e-05 mfcc err=3.65e-05
+  00016_noise                  frames= 117 log-mel err=2.40e-05 mfcc err=1.16e-05
+  00017_pluck                  frames= 128 log-mel err=1.56e-04 mfcc err=4.69e-05
+  00018_tone                   frames= 138 log-mel err=6.58e-03 mfcc err=5.15e-03
+  00019_chirp                  frames= 227 log-mel err=4.30e-02 mfcc err=1.41e-02
+  00020_vowel                  frames= 114 log-mel err=1.06e-04 mfcc err=2.05e-04
+  00021_word                   frames= 163 log-mel err=2.12e-02 mfcc err=7.25e-03
+  00022_noise                  frames= 267 log-mel err=4.78e-06 mfcc err=1.82e-06
+  00023_pluck                  frames= 217 log-mel err=4.13e-05 mfcc err=1.89e-05
+NumPy check: 24 files, max log-mel err 6.41e-02, max MFCC err 1.92e-02 -> PASS
+
+################ Plots
++ python3 scripts/plot_features.py --wav_dir data/synthetic --out output/synthetic --timing_csv output/timing.csv
+Plots written to output/synthetic/plots
+
+Run finished Fri 27 Nov 2026 06:04:15 PM UTC with 1 failed step(s). Log: output/logs/run_20261127_180337.log
+label          num_files  streams  batch_frames  gpu_wall_ms  gpu_files_per_s  gpu_realtime_factor  cpu_ms    speedup  verify_pass
+main_4streams  1000       4        8192          23.488       42575.3          75483.4              1409.219  60.00    PASS       
+streams_1      1000       1        8192          34.046       29371.7          52074.2              0.000     0.00     n/a        
+streams_2      1000       2        8192          23.351       42825.3          75926.7              0.000     0.00     n/a        
+streams_8      1000       8        8192          25.225       39643.3          70285.2              0.000     0.00     n/a        
+batch_512      1000       4        512           38.455       26004.3          46104.0              0.000     0.00     n/a        
+batch_2048     1000       4        2048          26.399       37880.8          67160.4              0.000     0.00     n/a        
+batch_32768    1000       4        32768         24.454       40893.7          72502.0              0.000     0.00     n/a        
+wide_80mel     1000       4        8192          40.358       24778.4          43930.6              3039.346  75.31    FAIL       
+fsdd_speech    3000       4        8192          13.460       222883.7         97497.0              481.738   35.79    PASS       

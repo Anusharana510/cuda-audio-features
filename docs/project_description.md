@@ -25,6 +25,11 @@ into one batch, using segment tables so that one launch covers dozens of
 files. Batches then run on several CUDA streams, each with its own pinned
 buffers and cuFFT plan, so copies overlap computation.
 
+On the Coursera lab's NVIDIA L4, the 1,000 synthetic clips take 23.5 ms
+end to end (60× the single-threaded CPU), and the 3,000 spoken digits take
+13.5 ms (35.8×). Every file matches the CPU reference. Using two streams
+cut the run time by 31%; batches that were too small made it 64% slower.
+
 Every GPU result is checked against a double-precision CPU reference and an
 independent NumPy implementation. The program logs per-stage timings and
 speedup over the CPU to CSV, and I ran sweeps over the number of streams and

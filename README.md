@@ -153,7 +153,8 @@ Exit code: 0 on success, 1 on bad input, 2 if GPU and CPU results disagree.
    clips the max difference is 2e-2 in log-mel and 7e-3 in MFCC; most
    files are around 1e-5.
 3. **GPU vs NumPy** (`run.sh` runs `numpy_reference.py` on the saved GPU
-   features).
+   features). On the L4 run: 24 files, max difference 6.4e-2 in log-mel
+   and 1.9e-2 in MFCC, PASS.
 
 The larger differences come from **near-silent bands**. When a pure tone is
 pre-emphasized, the low mel bands keep only the -70 dB noise floor, and the
@@ -176,14 +177,62 @@ visible ones. Loud bands agree to about 1e-5.
 
 ## Results
 
-Copy these numbers from `output/timing.csv` after running on the GPU.
+Measured in the Coursera GPU lab: **NVIDIA L4** (compute 8.9, 58 SMs), CUDA
+11.3. All numbers come from `output/timing.csv` and
+`output/logs/run_20261127_180337.log`. "GPU time" is end to end: packing,
+host↔device copies, all kernels and unpacking (disk reads excluded). The
+CPU baseline is the single-threaded C++ reference on the same files.
 
-| Run | Files | Audio | GPU time | Files/s | × real time | CPU time | Speedup |
-|---|---|---|---|---|---|---|---|
-| main_4streams | 1000 | – | – | – | – | – | – |
-| streams_1 / 2 / 8 | 1000 | – | – | – | – | – | – |
-| batch_512 / 2048 / 32768 | 1000 | – | – | – | – | – | – |
-| fsdd_speech | 3000 | – | – | – | – | – | – |
+| Run | Files | Audio | GPU time | Files/s | × real time | CPU time | Speedup | Check vs CPU |
+|---|---|---|---|---|---|---|---|---|
+| **main_4streams** (synthetic) | 1,000 | 29.5 min | **23.5 ms** | 42,575 | 75,483× | 1,409 ms | **60.0×** | PASS (all 1,000) |
+| **fsdd_speech** (real speech, 8 kHz) | 3,000 | 21.9 min | **13.5 ms** | 222,884 | 97,497× | 482 ms | **35.8×** | PASS (all 3,000), max err 2.9e-4 |
+| wide_80mel (1024-pt FFT, 80 mels, 20 MFCC) | 1,000 | 29.5 min | 40.4 ms | 24,778 | 43,931× | 3,039 ms | 75.3× | FAIL by a hair (see below) |
+
+**Stream sweep** (1,000 clips, 8,192 frames per batch, 22 batches):
+
+| Streams | 1 | 2 | 4 | 8 |
+|---|---|---|---|---|
+| GPU time (ms) | 34.0 | **23.4** | 23.5 | 25.2 |
+
+**Batch-size sweep** (1,000 clips, 4 streams):
+
+| Frames per batch | 512 | 2,048 | 8,192 | 32,768 |
+|---|---|---|---|---|
+| Batches | 426 | 90 | 22 | 6 |
+| GPU time (ms) | 38.5 | 26.4 | **23.5** | 24.5 |
+
+What the numbers show:
+
+* **Batching matters most.** Tiny batches (512 frames, about 3 clips) take
+  64% longer than 8,192-frame batches. With 426 batches, launch and copy
+  overheads dominate and each kernel has too few blocks to fill 58 SMs.
+* **Streams give 31% (34.0 → 23.4 ms), but two are enough.** Per-stage
+  times show the copies (H2D 4.5 ms + D2H 3.1 ms) cost *more* than all
+  kernels together (about 5 ms). The win comes from overlapping one
+  batch's copies with another batch's kernels. The L4 has one copy
+  engine per direction, so extra streams queue behind it, and 8 streams
+  are slightly *slower* because of the extra synchronization.
+* **Very large batches lose some overlap.** With only 6 batches, the first
+  copy and the last kernel can't overlap anything, so 32,768 frames is a
+  little slower than 8,192.
+* **Speedup grows with work per frame:** 35.8× at 8 kHz / 256-point FFT,
+  60× at 16 kHz / 512-point, 75× at 1024-point / 80 mels. The CPU cost
+  grows with FFT size much faster than the GPU cost does.
+
+### The one failed check
+
+`wide_80mel` failed verification because its largest log-mel difference
+was **0.2005 against a 0.2 tolerance**. The MFCC difference was a
+comfortable 0.037. All of the worst files are **pure chirps**: a single
+sinusoid leaves most of the 80 narrow mel bands at the -70 dB noise floor,
+where the log turns float32 rounding into visible differences (see
+Correctness checks). On the 1,000-clip main run, 58% of files differ from
+the CPU by less than 1e-3, the worst file (also a chirp) differs by 0.097,
+and on real speech the worst difference is 2.9e-4. I left the result as
+it is rather than quietly widening the tolerance after the fact. A
+better check would compare only bands within, say, 60 dB of each frame's
+peak (see Next steps).
 
 ## Challenges and lessons learned
 
@@ -219,6 +268,11 @@ Copy these numbers from `output/timing.csv` after running on the GPU.
 * A real-time streaming mode for live microphone input.
 * Run on a larger real corpus (for example LibriSpeech or an Indic-language
   speech dataset) and sweep `n_fft` and `n_mels` sizes.
+* Make verification aware of dynamic range: compare only bands within about
+  60 dB of each frame's peak, so float32 noise in silent bands can't cause
+  a false FAIL like the `wide_80mel` one.
+* Shrink the D2H copy, which costs more than all the kernels: return
+  float16 features, or skip log-mel when only MFCCs are needed.
 
 ## Code style
 
