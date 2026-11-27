@@ -114,7 +114,7 @@ int Run(const CliOptions& options) {
   const Clock::time_point load_start = Clock::now();
   const std::vector<Utterance> utterances = LoadUtterances(options);
   if (utterances.empty()) {
-    std::fprintf(stderr, "No usable .wav files in %s\n",
+    std::fprintf(stderr, "No usable .wav files in %s (missing directory?)\n",
                  options.input_dir.c_str());
     return 1;
   }

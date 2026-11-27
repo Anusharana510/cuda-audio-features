@@ -128,7 +128,12 @@ bool ReadWav(const std::string& path, Utterance* utterance,
 
 std::vector<std::string> ListWavFiles(const std::string& directory) {
   std::vector<std::string> files;
-  for (const auto& entry : std::filesystem::directory_iterator(directory)) {
+  // Non-throwing overload: a missing directory yields an empty list, which
+  // the caller reports, instead of an uncaught filesystem_error.
+  std::error_code error;
+  std::filesystem::directory_iterator it(directory, error);
+  if (error) return files;
+  for (const auto& entry : it) {
     if (!entry.is_regular_file()) continue;
     std::string extension = entry.path().extension().string();
     std::transform(extension.begin(), extension.end(), extension.begin(),

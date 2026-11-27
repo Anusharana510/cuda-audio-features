@@ -24,7 +24,8 @@ bool ReadWav(const std::string& path, Utterance* utterance,
              std::string* error);
 
 // Returns the .wav files (case-insensitive extension) directly inside
-// directory, sorted by name so runs are reproducible.
+// directory, sorted by name so runs are reproducible. Returns an empty list
+// if the directory does not exist or cannot be read.
 std::vector<std::string> ListWavFiles(const std::string& directory);
 
 }  // namespace audio_features

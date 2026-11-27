@@ -41,6 +41,12 @@ echo "Run started $(date)"
 nvidia-smi || echo "(nvidia-smi not available)"
 nvcc --version | tail -n 2 || true
 
+if ! "${PYTHON}" -c "import numpy, matplotlib" 2>/dev/null; then
+  echo "Installing numpy and matplotlib for data generation and plots..."
+  "${PYTHON}" -m pip install --user numpy matplotlib || \
+    echo "!!!! pip install failed: synthetic data, checks and plots will fail"
+fi
+
 make -j4 || { echo "Build failed"; exit 1; }
 "${BIN}" --help | head -n 3
 
